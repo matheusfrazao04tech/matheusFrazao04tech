@@ -28,7 +28,9 @@ Graduando em **Ciência da Computação**, construindo uma base sólida em progr
 
 ## 📂 Projetos
 
-> Em breve! Estou preparando meus primeiros projetos para publicar aqui.
+- **[Análise do Campeonato Brasileiro](https://github.com/matheusfrazao04tech/analise-brasileirao)**: análise exploratória de 2003 a 2024, com vantagem de jogar em casa e gols por temporada. *Python, Pandas, Matplotlib*
+- **[Análise da Champions League](https://github.com/matheusfrazao04tech/analise-champions-league)**: resultados e gols por fase da temporada 2015-16. *Python, Pandas, Seaborn*
+- **[Análise da Libertadores](https://github.com/matheusfrazao04tech/analise-libertadores)**: 752 partidas (2017-2022), com teste da hipótese de altitude e margem de erro. *Python, Pandas, NumPy*
 
 ## 📫 Contato
 
