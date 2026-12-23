@@ -35,7 +35,7 @@ Graduando em **Ciência da Computação**, construindo uma base sólida em progr
 ## 📫 Contato
 
 - LinkedIn: [linkedin.com/in/frazao-matheus](https://www.linkedin.com/in/frazao-matheus/)
-- E-mail: matheusfrazao04tech@gmail.com
+- E-mail:  matheusfrazao04tech@gmail.com
 
 ---
 
